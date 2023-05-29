@@ -2,7 +2,7 @@
 
 El trabajo consiste en conocer, comparar, modificar u operar con los datos de la generación de electricidad, mediante todos los tipos de energías en España durante los años de 2021 y 2022. El objetivo inicial del programa es que el usuario pueda acceder de manera fácil y sencilla a los datos del fichero así como a las estadísticas de cada generación eléctrica o a la comparación de estas. Después de realizar cualquiera de estas opciones se le preguntará al usuario si desea permanecer en el programa (lo que le llevará al menú principal para elegir que operación realizar desde el principio) o si desea salir del programa y finalizarlo.
 
-La principal función de nuestra estructura será(aquí es lo que falta rellenar)
+La principal función de nuestra estructura será **(aquí es lo que falta rellenar)**
 
 En primer lugar, el programa le pide al usuario elegir consultar una generación de electricidad individual (indicando 1) o bien una comparativa (indicando 2), como se muestra en la imagen adjunta. 
 ![foto1](https://github.com/aigora/tw_E10X_2022_2023-bajas_expectativas/assets/130778976/6d833399-a4f9-4b33-9cb9-32de6af4478d)
